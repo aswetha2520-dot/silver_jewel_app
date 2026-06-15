@@ -1,0 +1,56 @@
+.products-header {
+  background-color: #f9fafb;
+  padding: 60px 20px;
+  text-align: center;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.products-header h1 {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+.products-header p {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+}
+
+.products-content {
+  padding: 60px 20px;
+}
+
+.filters-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.filter-btn {
+  padding: 10px 24px;
+  border-radius: 30px;
+  border: 1px solid #d1d5db;
+  background-color: var(--primary-white);
+  color: var(--text-muted);
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.filter-btn:hover {
+  border-color: var(--primary-dark);
+  color: var(--primary-dark);
+}
+
+.filter-btn.active {
+  background-color: var(--primary-dark);
+  color: var(--primary-white);
+  border-color: var(--primary-dark);
+}
+
+.no-products {
+  text-align: center;
+  padding: 40px;
+  color: var(--text-muted);
+  font-size: 1.2rem;
+}

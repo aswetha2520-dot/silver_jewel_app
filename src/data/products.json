@@ -1,0 +1,272 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Silver Solitaire Ring",
+    "category": "Rings",
+    "price": 120.00,
+    "rating": 4.8,
+    "description": "A timeless solitaire ring crafted from premium 925 sterling silver, featuring a brilliant cut cubic zirconia centerpiece.",
+    "image": "/images/rings/ring-01.png"
+  },
+  {
+    "id": 2,
+    "name": "Eternity Band Ring",
+    "category": "Rings",
+    "price": 85.00,
+    "rating": 4.5,
+    "description": "An elegant eternity band with a seamless row of micro-pave stones set in highly polished 925 silver.",
+    "image": "/images/rings/ring-02.png"
+  },
+  {
+    "id": 3,
+    "name": "Vintage Filigree Ring",
+    "category": "Rings",
+    "price": 95.00,
+    "rating": 4.7,
+    "description": "Intricate filigree patterns adorn this vintage-inspired silver ring, offering a delicate and romantic look.",
+    "image": "/images/rings/ring-03.png"
+  },
+  {
+    "id": 4,
+    "name": "Minimalist Twist Ring",
+    "category": "Rings",
+    "price": 55.00,
+    "rating": 4.9,
+    "description": "A simple yet stylish twisted design, perfect for stacking or wearing alone for a minimalist vibe.",
+    "image": "/images/rings/ring-04.png"
+  },
+  {
+    "id": 5,
+    "name": "Silver Statement Ring",
+    "category": "Rings",
+    "price": 140.00,
+    "rating": 4.6,
+    "description": "Make an impression with this bold, chunky silver statement ring featuring an abstract contemporary design.",
+    "image": "/images/rings/ring-05.png"
+  },
+  {
+    "id": 6,
+    "name": "Halo Diamond Silver Ring",
+    "category": "Rings",
+    "price": 160.00,
+    "rating": 4.8,
+    "description": "A dazzling halo layout composed of dozens of small stones radiating pure brilliance around a center gem.",
+    "image": "/images/rings/ring-06.png"
+  },
+  {
+    "id": 7,
+    "name": "Silver Claddagh Ring",
+    "category": "Rings",
+    "price": 65.00,
+    "rating": 4.4,
+    "description": "A traditional Irish Claddagh ring cast in sterling silver, symbolizing love, loyalty, and friendship.",
+    "image": "/images/rings/ring-07.png"
+  },
+  {
+    "id": 8,
+    "name": "Braided Silver Ring",
+    "category": "Rings",
+    "price": 75.00,
+    "rating": 4.5,
+    "description": "A beautiful intertwined braid design symbolizing strength and unity, crafted in pure 925 silver.",
+    "image": "/images/rings/ring-08.png"
+  },
+  {
+    "id": 9,
+    "name": "Hammered Silver Ring",
+    "category": "Rings",
+    "price": 50.00,
+    "rating": 4.3,
+    "description": "Hand-hammered finish gives this ring an artisanal and rugged texture while maintaining elegance.",
+    "image": "/images/rings/ring-09.png"
+  },
+  {
+    "id": 10,
+    "name": "Stackable Silver Rings",
+    "category": "Rings",
+    "price": 110.00,
+    "rating": 4.7,
+    "description": "A set of three delicate silver bands meant to be stacked together, showcasing unique textures.",
+    "image": "/images/rings/ring-10.png"
+  },
+  {
+    "id": 11,
+    "name": "Diamond-Cut Silver Chain",
+    "category": "Necklaces",
+    "price": 110.00,
+    "rating": 4.8,
+    "description": "A radiant diamond-cut silver chain that catches the light from every angle. Ideal for daily wear.",
+    "image": "/images/necklaces/necklace-01.png"
+  },
+  {
+    "id": 12,
+    "name": "Sapphire Pendant Necklace",
+    "category": "Necklaces",
+    "price": 180.00,
+    "rating": 4.9,
+    "description": "A striking teardrop sapphire surrounded by genuine silver. An exquisite piece for formal occasions.",
+    "image": "/images/necklaces/necklace-02.png"
+  },
+  {
+    "id": 13,
+    "name": "Silver Heart Locket",
+    "category": "Necklaces",
+    "price": 95.00,
+    "rating": 4.5,
+    "description": "Keep your loved ones close with this beautifully engraved sterling silver heart locket necklace.",
+    "image": "/images/necklaces/necklace-03.png"
+  },
+  {
+    "id": 14,
+    "name": "Layered Coin Necklace",
+    "category": "Necklaces",
+    "price": 130.00,
+    "rating": 4.7,
+    "description": "A trendy multi-layered necklace featuring polished silver coin accents.",
+    "image": "/images/necklaces/necklace-04.png"
+  },
+  {
+    "id": 15,
+    "name": "Pearl Drop Necklace",
+    "category": "Necklaces",
+    "price": 150.00,
+    "rating": 4.6,
+    "description": "Lustrous freshwater pearl suspended from a delicate silver chain, offering pure sophistication.",
+    "image": "/images/necklaces/necklace-05.png"
+  },
+  {
+    "id": 16,
+    "name": "Silver Choker Necklace",
+    "category": "Necklaces",
+    "price": 85.00,
+    "rating": 4.4,
+    "description": "A sleek and solid silver choker that rests perfectly against the collarbone.",
+    "image": "/images/necklaces/necklace-06.png"
+  },
+  {
+    "id": 17,
+    "name": "Infinity Silver Necklace",
+    "category": "Necklaces",
+    "price": 70.00,
+    "rating": 4.8,
+    "description": "The symbol of forever captured perfectly in pure sterling silver attached to a fine chain.",
+    "image": "/images/necklaces/necklace-07.png"
+  },
+  {
+    "id": 18,
+    "name": "Silver Bar Necklace",
+    "category": "Necklaces",
+    "price": 60.00,
+    "rating": 4.5,
+    "description": "A horizontal silver bar necklace with custom engraving options, a modern minimalist dream.",
+    "image": "/images/necklaces/necklace-08.png"
+  },
+  {
+    "id": 19,
+    "name": "Tree of Life Silver Necklace",
+    "category": "Necklaces",
+    "price": 115.00,
+    "rating": 4.7,
+    "description": "Intricate tree roots and branches encased in a silver circle, presenting strong family ties.",
+    "image": "/images/necklaces/necklace-09.png"
+  },
+  {
+    "id": 20,
+    "name": "Engraved Silver Disc Necklace",
+    "category": "Necklaces",
+    "price": 90.00,
+    "rating": 4.3,
+    "description": "A brushed silver disc that catches the light wonderfully, hung gracefully on a twisted link chain.",
+    "image": "/images/necklaces/necklace-10.png"
+  },
+  {
+    "id": 21,
+    "name": "Silver Hoop Earrings",
+    "category": "Earrings",
+    "price": 65.00,
+    "rating": 4.8,
+    "description": "Classic and essential mid-sized silver hoops with a seamless closure.",
+    "image": "/images/earrings/earring-01.png"
+  },
+  {
+    "id": 22,
+    "name": "Crystal Stud Earrings",
+    "category": "Earrings",
+    "price": 45.00,
+    "rating": 4.9,
+    "description": "High-quality, sparkling crystal set in a secure 4-prong silver stud setting.",
+    "image": "/images/earrings/earring-02.png"
+  },
+  {
+    "id": 23,
+    "name": "Chandelier Drop Earrings",
+    "category": "Earrings",
+    "price": 115.00,
+    "rating": 4.7,
+    "description": "Elaborate chandelier style drop earrings that add a touch of glamour to any evening gown.",
+    "image": "/images/earrings/earring-03.png"
+  },
+  {
+    "id": 24,
+    "name": "Silver Threader Earrings",
+    "category": "Earrings",
+    "price": 55.00,
+    "rating": 4.5,
+    "description": "Modern and edgy silver threader earrings with a sleek precision bar finish.",
+    "image": "/images/earrings/earring-04.png"
+  },
+  {
+    "id": 25,
+    "name": "Geometric Silver Dangles",
+    "category": "Earrings",
+    "price": 80.00,
+    "rating": 4.4,
+    "description": "Art-deco inspired geometric earrings crafted purely from recycled sterling silver.",
+    "image": "/images/earrings/earring-05.png"
+  },
+  {
+    "id": 26,
+    "name": "Silver Cuff Bracelet",
+    "category": "Bracelets",
+    "price": 160.00,
+    "rating": 4.8,
+    "description": "A heavy, solid silver cuff bracelet with an open back design for an adjustable fit.",
+    "image": "/images/bracelets/bracelet-01.png"
+  },
+  {
+    "id": 27,
+    "name": "Charm Bracelet",
+    "category": "Bracelets",
+    "price": 135.00,
+    "rating": 4.6,
+    "description": "A link charm bracelet perfect for collecting and showcasing miniature silver ornaments.",
+    "image": "/images/bracelets/bracelet-02.png"
+  },
+  {
+    "id": 28,
+    "name": "Tennis Bracelet",
+    "category": "Bracelets",
+    "price": 220.00,
+    "rating": 4.9,
+    "description": "A luxurious silver tennis bracelet adorned with uniformly sized clear zirconia stones.",
+    "image": "/images/bracelets/bracelet-03.png"
+  },
+  {
+    "id": 29,
+    "name": "Bolo Slide Silver Bracelet",
+    "category": "Bracelets",
+    "price": 90.00,
+    "rating": 4.5,
+    "description": "A flexible slide bracelet designed with a lightweight and modern silver mesh.",
+    "image": "/images/bracelets/bracelet-04.png"
+  },
+  {
+    "id": 30,
+    "name": "Interlocking Link Bracelet",
+    "category": "Bracelets",
+    "price": 145.00,
+    "rating": 4.7,
+    "description": "Substantial silver interlocking links create a bold, timeless piece for everyday elegance.",
+    "image": "/images/bracelets/bracelet-05.png"
+  }
+]
